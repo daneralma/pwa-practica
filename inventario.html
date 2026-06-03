@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#c0392b">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Licores">
+  <meta name="description" content="Sistema de inventario para Tienda de Licores">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="apple-touch-icon" href="/img/icons/icon-192x192.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/img/icons/icon-192x192.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventario</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="menu">
+    <h1>Tienda de Licores</h1>
+    <nav>
+      <ul>
+        <li class="nav-item"><a href="dashboard.html">Inicio</a></li>
+        <li class="nav-item"><a href="catalogo.html">Catálogo</a></li>
+        <li class="nav-item"><a href="inventario.html">Inventario</a></li>
+        <li class="nav-item"><a href="movimientos.html">Movimientos</a></li>
+        <li class="nav-item"><a href="reportes.html">Reportes</a></li>
+        <li class="nav-item"><a href="login.html">Salir</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h2>Registrar Producto</h2>
+    <form class="form-inventario">
+      <input type="text" placeholder="Nombre del producto" required>
+      <select>
+        <option>Licores</option>
+        <option>Vinos</option>
+        <option>Cervezas</option>
+        <option>Refrescos</option>
+        <option>Complementos</option>
+      </select>
+      <input type="text" placeholder="Unidad" required>
+      <input type="number" placeholder="Precio unitario(Bs)" required>
+      <button type="submit">Guardar</button>
+    </form>
+
+    <h2>Inventario Actual</h2>
+    <button id="actualizar-inventario">Actualizar Inventario</button>
+
+    <table class="tabla-inventario">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Producto</th>
+          <th>Departamento</th>
+          <th>Unidad</th>
+          <th>Stock</th>
+          <th>Precio unitario(Bs)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Aquí se llenará con el inventario actual -->
+      </tbody>
+    </table>
+  </main>
+  <script src="/js/pwa.js" defer></script>
+</body>
+</html>
